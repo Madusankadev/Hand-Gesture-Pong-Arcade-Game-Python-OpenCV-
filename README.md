@@ -6,16 +6,6 @@ Built with **Python**, **OpenCV** (video and drawing) and **MediaPipe Hands** (r
 
 ---
 
-## Demo
-
-- **Video walkthrough:** [add YouTube link]
-- **Screenshots:** add images to `docs/screenshots/`
-
-| Gameplay | Score dashboard | Game over |
-|---|---|---|
-| ![gameplay](docs/screenshots/gameplay.png) | ![dashboard](docs/screenshots/dashboard.png) | ![gameover](docs/screenshots/gameover.png) |
-
----
 
 ## Features
 
